@@ -1,0 +1,5 @@
+{
+  "model_type": "RandomForestRegressor",
+  "metric": "RMSLE",
+  "competition": "Bike Sharing Demand"
+}
